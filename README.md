@@ -1,4 +1,4 @@
-# MedReg Intel Platform
+# MedReg Intel™ Platform
 
 🚀 AI-powered regulatory intelligence platform for medical devices in India
 
@@ -19,7 +19,7 @@ This leads to slower market entry and increased compliance risks.
 
 ## 💡 Solution
 
-MedReg Intel is building an AI-powered platform to simplify:
+MedReg Intel™ is building an AI-powered platform to simplify:
 
 - CDSCO approval workflows  
 - Medical device classification (Class A/B/C/D)  
@@ -63,4 +63,7 @@ To become India's leading regulatory intelligence platform for MedTech and simpl
 
 ## 🤝 About
 
-Built under **MedReg Intel** initiative by Ayush Healthcare Solutions.
+Built under **MedReg Intel™** initiative by Ayush Healthcare Solutions.
+
+
+
